@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>AquaNova Help (iPhone and iPad)</title>
+<meta name="description" content="Help and contact for AquaNova: Ocean Match 3 on iPhone and iPad.">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#081633;color:#DCE8F7;font:17px/1.6 system-ui,-apple-system,sans-serif}
+main{max-width:680px;margin:0 auto;padding:28px 18px 48px}
+h1{color:#fff;font-size:28px;line-height:1.25;margin:20px 0 6px}
+h2{color:#7FE3FF;font-size:20px;margin:28px 0 6px}
+p,ul{margin:0 0 10px}ul{padding-left:22px}
+a{color:#FFD86B}
+nav{display:flex;gap:8px}
+button{min-height:44px;padding:0 18px;border-radius:22px;border:1px solid #4F7FB5;background:transparent;color:#DCE8F7;font:600 16px system-ui,sans-serif}
+button[aria-pressed=true]{background:#FFC23D;border-color:#FFC23D;color:#0B1D44}
+footer{margin-top:36px;padding-top:16px;border-top:1px solid #24406B;font-size:15px}
+</style>
+</head>
+<body>
+<main>
+<nav><button data-set="en" aria-pressed="true">English</button><button data-set="tr" aria-pressed="false">Türkçe</button></nav>
+
+<section lang="en">
+<h1>AquaNova Help</h1>
+<p>For AquaNova: Ocean Match 3 on iPhone and iPad.</p>
+<h2>How do I play?</h2>
+<p>Swap two neighbouring sea creatures to line up three or more of the same kind. Reach the goal shown at the top before your moves run out.</p>
+<h2>How do I get boosters, pearls and gold?</h2>
+<p>You earn them by playing: from levels, quests, gift packs on the map, the Daily Bonus and the Daily Wheel. Nothing is sold in the iPhone and iPad version.</p>
+<h2>I ran out of lives</h2>
+<p>Lives come back by themselves over time. You can also refill them with gold or pearls you earned in the game.</p>
+<h2>How do I keep my progress on a new device?</h2>
+<p>Open your profile on the home screen and sign in. Sign in with the same account on the new device to bring your progress back. Signing in is optional.</p>
+<h2>How do I delete my account?</h2>
+<p>Home screen, Settings, Delete My Account. This removes your progress, captain name and cloud save for good.</p>
+<h2 id="contact">Contact</h2>
+<p>Write to <a href="mailto:aquanova.game@outlook.com">aquanova.game@outlook.com</a>. Please add your device model and the level number if you are reporting a problem.</p>
+</section>
+
+<section lang="tr" hidden>
+<h1>AquaNova Yardım</h1>
+<p>iPhone ve iPad'deki AquaNova: Ocean Match 3 için.</p>
+<h2>Nasıl oynanır?</h2>
+<p>Yan yana duran iki deniz canlısının yerini değiştir, aynı türden üç ya da daha fazlasını sırala. Hamlelerin bitmeden üstte yazan hedefe ulaş.</p>
+<h2>Güçlendirici, inci ve altını nasıl kazanırım?</h2>
+<p>Oynayarak kazanırsın: level'lardan, görevlerden, haritadaki hediye paketlerinden, Günlük Bonus'tan ve Günlük Çevirme'den. iPhone ve iPad sürümünde hiçbir şey satılmaz.</p>
+<h2>Canım bitti</h2>
+<p>Canlar zamanla kendiliğinden dolar. Oyunda kazandığın altın ya da inciyle de doldurabilirsin.</p>
+<h2>İlerlememi yeni cihaza nasıl taşırım?</h2>
+<p>Ana ekrandan profilini aç ve giriş yap. Yeni cihazda aynı hesapla girersen ilerlemen geri gelir. Giriş yapmak zorunlu değildir.</p>
+<h2>Hesabımı nasıl silerim?</h2>
+<p>Ana ekran, Seçenekler, Hesabımı Sil. İlerlemen, kaptan adın ve bulut kaydın kalıcı olarak silinir.</p>
+<h2>İletişim</h2>
+<p><a href="mailto:aquanova.game@outlook.com">aquanova.game@outlook.com</a> adresine yaz. Sorun bildiriyorsan cihaz modelini ve level numarasını da ekle.</p>
+</section>
+
+<footer><a href="https://sites.google.com/view/aquanova-gizlilik">Privacy Policy / Gizlilik Politikası</a><br>© 2026 Züleyha Erdoğan, AquaNova</footer>
+</main>
+<script>
+function set(l){document.documentElement.lang=l;
+document.querySelectorAll('section').forEach(function(s){s.hidden=s.lang!==l});
+document.querySelectorAll('[data-set]').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.set===l)});}
+document.querySelectorAll('[data-set]').forEach(function(b){b.onclick=function(){set(b.dataset.set)}});
+if((navigator.language||'').toLowerCase().indexOf('tr')===0)set('tr');
+if(location.hash)setTimeout(function(){var s=document.querySelector('section:not([hidden])');var h=s.querySelectorAll('h2');h[h.length-1].scrollIntoView()},0);
+</script>
+</body>
+</html>
